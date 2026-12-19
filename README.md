@@ -9,7 +9,6 @@
 ### 👩‍💻 A little about me
 
 I'm a Computer Engineering undergraduate, interested in building things at the intersection of AI, robotics, and intelligent systems.
-
 I enjoy experimenting with ideas, working on projects, and figuring things out as I go. Currently exploring computer vision, autonomous systems, and machine learning.
 
 ### 🔭 What I'm up to
@@ -23,12 +22,11 @@ I enjoy experimenting with ideas, working on projects, and figuring things out a
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,cpp,c,html,css,js,flask,opencv,git,github,linux,vscode,anaconda&perline=7" />
+    <img src="https://skillicons.dev/icons?i=python,cpp,c,html,css,flask,opencv,git,github,linux,vscode,anaconda&perline=13" />
   </a>
 </p>
 
 **Libraries & Frameworks:** NumPy, Pandas, Scikit learn, OpenCV, Streamlit.
-
 **Currently exploring:** ROS, Computer Vision, Autonomous Systems.
 
 ### 🚀 Some Things I've Built
@@ -39,12 +37,6 @@ I enjoy experimenting with ideas, working on projects, and figuring things out a
 | [Mine Subsidence Prediction](https://github.com/Divyanshi-gupta1/SIH_MINE_SUBSIDENCE) | ML based early warning prototype for mine subsidence. |
 | [AI Task Manager](https://github.com/Divyanshi-gupta1/AI_Task_Manager) | An AI powered task management application for students. |
 
-### 🏆 A Few Highlights
-
-- 🥇 National level winner: MTS NANDA research competition.
-- 🤿 Deputy R&D Lead: AUV Club.
-- 🔬 Exploring research in Computer Vision and Autonomous Systems.
-
 ### 🌐 Let's Connect
 
 <p align="left">
@@ -52,8 +44,8 @@ I enjoy experimenting with ideas, working on projects, and figuring things out a
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-black?style=for-the-badge&logo=vercel"    />
   </a>
   
-  <a href="https://github.com/Divyanshi-gupta1">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"    />
+  <a href="https://www.linkedin.com/in/divyanshi-gupta27/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
 
