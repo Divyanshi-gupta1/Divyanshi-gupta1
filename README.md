@@ -27,6 +27,7 @@ I enjoy experimenting with ideas, working on projects, and figuring things out a
 </p>
 
 **Libraries & Frameworks:** NumPy, Pandas, Scikit learn, OpenCV, Streamlit.
+
 **Currently exploring:** ROS, Computer Vision, Autonomous Systems.
 
 ### 🚀 Some Things I've Built
