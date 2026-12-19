@@ -38,7 +38,6 @@ I enjoy experimenting with ideas, working on projects, and figuring things out a
 | [AI Exoplanet Detection](https://github.com/Divyanshi-gupta1/AI-Exoplanet-Detection) | ML based approach to identifying potential exoplanets using TESS data. |
 | [Mine Subsidence Prediction](https://github.com/Divyanshi-gupta1/SIH_MINE_SUBSIDENCE) | ML based early warning prototype for mine subsidence. |
 | [AI Task Manager](https://github.com/Divyanshi-gupta1/AI_Task_Manager) | An AI powered task management application for students. |
-| [Movie Sentiment Analyzer](https://github.com/Divyanshi-gupta1/Movie_Sentiment_Analyzer) | Sentiment classification using NLP and Machine Learning. |
 
 ### 🏆 A Few Highlights
 
@@ -46,21 +45,15 @@ I enjoy experimenting with ideas, working on projects, and figuring things out a
 - 🤿 Deputy R&D Lead: AUV Club.
 - 🔬 Exploring research in Computer Vision and Autonomous Systems.
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Divyanshi-gupta1&show_icons=true&theme=transparent&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divyanshi-gupta1&layout=compact&theme=transparent&hide_border=true" height="165" />
-</p>
-
 ### 🌐 Let's Connect
 
 <p align="left">
   <a href="https://divyanshigupta.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-black?style=for-the-badge&logo=vercel" />
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-black?style=for-the-badge&logo=vercel"    />
   </a>
+  
   <a href="https://github.com/Divyanshi-gupta1">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"    />
   </a>
 </p>
 
